@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Secrets
+.env
+backend/.env
+
+# Node
+node_modules/
+frontend/dist/
+
+# Local index (uploaded PDFs, embeddings, graph)
+data/*
+!data/.gitkeep
+
+.vercel
