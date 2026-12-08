@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Baloo 2", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Hind", ui-sans-serif, system-ui, sans-serif;
+  --color-maroon: #5c0b1c;
+  --color-maroon-dark: #3d0712;
+  --color-gold: #ffb627;
+  --color-ink: #1d1418;
+  --color-dim: #6b5a60;
+  --color-rule: #e6dcdf;
+  --color-paper: #faf6f2;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.bulbs {
+  height: 8px;
+  background: radial-gradient(circle, var(--color-gold) 0 2.5px, transparent 3.5px) 0 0 / 16px 8px
+    repeat-x;
+}
+
+.answer ul {
+  list-style: disc;
+  padding-left: 1.2rem;
+  margin: 0.25rem 0;
+}
+.answer p {
+  margin: 0 0 0.5rem;
+}
+
+@keyframes pulse-soft {
+  50% {
+    opacity: 0.45;
+  }
+}
+.pulse-soft {
+  animation: pulse-soft 1.4s ease-in-out infinite;
+}
